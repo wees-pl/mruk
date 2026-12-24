@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Mruk.App/Mruk.App.csproj" />
+    <Project Path="src/Mruk.Core/Mruk.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Mruk.Checks/Mruk.Checks.csproj" />
+  </Folder>
+</Solution>

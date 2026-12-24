@@ -1,0 +1,9 @@
+bin/
+obj/
+.vs/
+.DS_Store
+art/kasztan/new-frames/
+__pycache__/
+art/ghosts/new-frames/
+art/ghosts/cloth-*.npy
+_to_delete/
